@@ -72,7 +72,7 @@ def scrub(line):
     """Blank out what is not prose, keeping columns so a reader can find the spot."""
     def blank(m):
         return " " * len(m.group(0))
-    line = re.sub(r"<!--.*?-->", blank, line)
+    line = re.sub(r"<!--.*?--!?>", blank, line, flags=re.DOTALL)  # HTML comments, including the "--!>" ending
     line = re.sub(r"`+[^`]*`+", blank, line)
     line = re.sub(r"\]\([^)]*\)", "]", line)                      # link targets
     line = re.sub(r"“[^”]*”|(?<![\w])\"[^\"]*\"", blank, line)        # quotations keep their author's punctuation
