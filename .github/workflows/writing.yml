@@ -1,0 +1,30 @@
+name: Writing
+
+on:
+  pull_request:
+    types: [opened, edited, synchronize, reopened]
+
+permissions:
+  contents: read
+
+concurrency:
+  group: writing-${{ github.event.pull_request.number }}
+  cancel-in-progress: true
+
+jobs:
+  serial-comma:
+    name: serial comma
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+      - name: Check the pull request title and body
+        run: python3 -I .github/scripts/check_serial_comma.py --pr-event
+      - name: Check the lines this pull request adds
+        if: ${{ !cancelled() }}
+        env:
+          BASE: ${{ github.event.pull_request.base.sha }}
+        run: python3 -I .github/scripts/check_serial_comma.py --changed "$BASE"
