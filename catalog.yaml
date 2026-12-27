@@ -310,3 +310,8 @@ studies:
     collections: [theologians, last-things-passages]
     tracked: true
     scope: The historical Reformed teaching on the third heaven, the final destination of the Christian, the new heavens and earth and the resurrection of the flesh, set against the Greek and Hebrew, the Jewish sources and the orthodox Lutherans
+  - id: luke-2-4-and-the-genealogies
+    title: Luke 2:4 in the Explanations of the Two Genealogies of Christ
+    path: analysis/luke-2-4-and-the-genealogies.md
+    covers: []
+    scope: How many exegetes, from Eusebius to the early twentieth century, use Luke 2:4–5 in explaining the genealogies of Matthew and Luke, with their words quoted and the Greek they argue from

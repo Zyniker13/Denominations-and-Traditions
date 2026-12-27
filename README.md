@@ -87,6 +87,16 @@ Reform), and contrasts it with the orthodox Lutheran position.
 [scripture/last-things/](scripture/last-things/README.md) prints the 45
 passages it argues from, in Hebrew, Greek and English.
 
+## Luke 2:4 and the Genealogies of Christ
+
+[analysis/luke-2-4-and-the-genealogies.md](analysis/luke-2-4-and-the-genealogies.md)
+counts the exegetes who use Luke 2:4–5 ("because he was of the house and
+lineage of David") in explaining why Matthew and Luke give Joseph different
+fathers, and quotes each of them: the Fathers and the medieval doctors, who
+use it to show that Mary shared Joseph's descent, and the commentators from
+Lightfoot to the early twentieth century, who use it to decide whose line
+Luke gives. It sets out the Greek they argue from in three editions.
+
 ## Index
 
 [INDEX.md](INDEX.md) lists every confession, collection and study, and shows
