@@ -106,6 +106,7 @@ taken it into account. How to add one is at the top of
 | [Preserved in Hebrew or in Greek? Scripture's Preservation Claims Tested Against the History of Its Text](analysis/preservation-hebrew-and-greek.md) | `preservation-hebrew-and-greek` | The strength of the preservation claims grounded in the Hebrew text or in the Septuagint; section 9 covers only the confessions' claims about the Hebrew and Greek text. 17 documents in the repository, 3 not in it. |
 | [God Quoting Scripture](analysis/god-quoting-scripture/README.md) | `god-quoting-scripture` | Every place where God, the Father, the Son or the Spirit, quotes earlier Scripture, counted by type and compared with the Septuagint, its other witnesses and the Hebrew. No confessional documents. |
 | [Heaven, the New Earth and the Resurrection of the Body](analysis/heaven-and-resurrection/README.md) | `heaven-and-resurrection` | The historical Reformed teaching on the third heaven, the final destination of the Christian, the new heavens and earth and the resurrection of the flesh, set against the Greek and Hebrew, the Jewish sources and the orthodox Lutherans. 23 documents in the repository. |
+| [Luke 2:4 in the Explanations of the Two Genealogies of Christ](analysis/luke-2-4-and-the-genealogies.md) | `luke-2-4-and-the-genealogies` | How many exegetes, from Eusebius to the early twentieth century, use Luke 2:4–5 in explaining the genealogies of Matthew and Luke, with their words quoted and the Greek they argue from. No confessional documents. |
 
 ## Coverage
 

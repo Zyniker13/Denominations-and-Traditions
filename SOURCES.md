@@ -175,6 +175,23 @@ above. Two further methods were used:
 | `reformed/american/edwards/` | *True Saints … Present with the Lord* (Boston, 1747); *A History of the Work of Redemption* (Boston reprint, 1782) | Evans-TCP N04758, N13864 | 1747; 1782; CC0 |
 | `reformed/princeton/hodge/systematic-theology-vol-3-last-things.md` | *Systematic Theology* III (Scribner, 1872) | CCEL `hodge/theology3`, checked against archive.org `systematictheolo03hodguoft` | 1872 |
 
+### Quoted in the study of Luke 2:4 and the genealogies
+
+[analysis/luke-2-4-and-the-genealogies.md](analysis/luke-2-4-and-the-genealogies.md)
+quotes the writers below for a sentence or a paragraph each. No new source
+files were added for it. Its own Sources table gives the edition, page and
+scan of every quotation; in summary:
+
+| Writers | Editions | Source | Public domain or license |
+| --- | --- | --- | --- |
+| Ambrose, Jerome, Bede | Migne, *Patrologia Latina* 15, 26 and 92 | archive.org scans, checked against the page images | 1845–1850 |
+| Aquinas | *Summa Theologica*, tr. English Dominicans; *Catena Aurea* (Oxford, 1841) | Project Gutenberg #19950; CCEL | Public domain |
+| Chrysostom | NPNF, first series, vol. 10 (1888) | CCEL `npnf110` | 1888 |
+| Lightfoot, Olshausen, Strauss, Mill, Hervey, Ebrard, Andrews, Godet, Grotius | Editions of 1827–1900 | archive.org scans named in the study, with page images for Strauss, Mill, and Ebrard | 1827–1900 |
+| Bengel, Meyer, Plumptre (Ellicott), the notes to Kelly's *Luke*, Poole, Benson, Jamieson–Fausset–Brown, the *Pulpit Commentary* | English editions of 1683–1907 | biblehub.com commentaries | 1683–1907 |
+| Sinaitic Syriac | A. S. Lewis, *A Translation of the Four Gospels from the Syriac of the Sinaitic Palimpsest* (1894) | archive.org `translationoffo00lewi` | 1894 |
+| Eusebius, *Questions to Stephanus* | Zamagni's Greek text (*Sources chrétiennes* 523, 2008), as printed in R. Pearse (ed.), *Gospel Problems and Solutions* (2010) | Pearse's edition | In copyright. Cited a phrase at a time, with the study's own translation; neither the Greek text nor Miller's translation is copied in |
+
 ### Copyright renewal search: *Works of Martin Luther*, vol. VI
 
 Volume VI of the Philadelphia edition was published in 1932, so it is in the
